@@ -1,0 +1,13 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* The legal site does not need repository or download navigation. */
+#header {
+  display: none;
+}
+
+section {
+  margin-top: 20px;
+}
