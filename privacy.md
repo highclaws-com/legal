@@ -8,6 +8,7 @@ permalink: /privacy/
 
 **Effective July 26, 2026**
 
+[Open Source Software Notice]({{ '/legal/open-source/' | relative_url }}) ·
 [Terms of Service]({{ '/terms/' | relative_url }})
 
 ## 1. Scope and accountability

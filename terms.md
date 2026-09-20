@@ -8,6 +8,7 @@ permalink: /terms/
 
 **Effective July 26, 2026**
 
+[Open Source Software Notice]({{ '/legal/open-source/' | relative_url }}) ·
 [Privacy Policy]({{ '/privacy/' | relative_url }})
 
 ## 1. Agreement
