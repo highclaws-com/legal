@@ -70,6 +70,7 @@ package, image, or distribution and in the detailed repository inventory.
 - [Caddy][caddy]
 - agent-browser components distributed in the HighClaws source tree
 - clawshell components distributed in the HighClaws source tree
+- [Buzz][buzz] command-line client, compiled into the sandbox image
 
 Apache-licensed distributions retain the applicable copyright notices,
 license text, attribution, and NOTICE material. Modifications to upstream
@@ -162,6 +163,7 @@ submitted using the Operator contact information in the
 [smallstep]: https://github.com/smallstep/certificates
 [juicefs]: https://github.com/juicedata/juicefs
 [caddy]: https://github.com/caddyserver/caddy
+[buzz]: https://github.com/block/buzz
 [grafana]: https://github.com/grafana/grafana
 [acme-sh]: https://github.com/acmesh-official/acme.sh
 [collabora]: https://github.com/CollaboraOnline/online
