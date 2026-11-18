@@ -6,7 +6,7 @@ permalink: /terms/
 
 # Terms of Service
 
-**Effective July 26, 2026**
+**Effective November 19, 2026**
 
 [Open Source Software Notice]({{ '/legal/open-source/' | relative_url }}) ·
 [Privacy Policy]({{ '/privacy/' | relative_url }})
@@ -37,7 +37,7 @@ The Service is not designed for emergency, life-support, safety-critical, or oth
 
 ## 4. AI models and output
 
-AI models are provided by independent third parties. The Service may temporarily process, transform between compatible protocols, and route prompts and output to the model selected by you or configured for a feature. We may record request counts, model identifiers, token usage, latency, and similar usage metadata for billing, limits, security, and operations.
+AI models are provided by independent third parties, either directly or through resellers, marketplaces, and routing services such as InferHub. The Service may temporarily process, transform between compatible protocols, and route prompts and output to the model selected by you or configured for a feature. We may record request counts, model identifiers, token usage, latency, and similar usage metadata for billing, limits, security, and operations.
 
 We do not secretly substitute a different model for the model you selected. A necessary protocol translation, provider-side routing decision, fallback expressly configured by you, or provider model-version change is not a secret substitution.
 
@@ -53,7 +53,19 @@ You must:
 
 The Service and AI output are not professional legal, medical, financial, safety, or other expert advice and must not be the sole basis for a high-impact decision about a person's rights, health, employment, housing, credit, education, insurance, or legal status.
 
-## 5. Complimentary and promotional models
+## 5. Plan-included, complimentary, and promotional models
+
+### Plan-included models
+
+A paid plan may include access to models that we obtain through third-party resellers, marketplaces, or routing services, including InferHub, and that are ultimately operated by independent upstream providers. Those parties are not parties to these Terms. Plan-included access is provided by the Operator and is not an official offering of InferHub or of any upstream provider.
+
+Plan-included models may be rate-limited, queued, slower, degraded, temporarily unavailable, subject to quota, changed in version or behaviour, replaced with a model of reasonably comparable capability, or withdrawn by us or by an upstream party. We do not guarantee that a plan-included model will remain available or will achieve any particular quality, speed, accuracy, context length, capability, or result, or be suitable for your purpose.
+
+None of these events is, by itself, a failure of the Service or a breach of these Terms. If a plan-included model becomes materially unavailable for an extended period and we do not provide a reasonably comparable alternative, your sole and exclusive remedy is, at our option, a reasonable service credit, a pro-rata credit for the affected unused period, or cancellation of future renewal without charge. This remedy is subject to Section 21 and does not limit a mandatory right under applicable law.
+
+Your use of plan-included models must also comply with the acceptable-use terms of the applicable reseller and upstream provider. We may suspend or restrict access to a plan-included model where reasonably necessary to comply with those terms or to prevent abuse.
+
+### Complimentary and promotional models
 
 We may make complimentary access to models available through OpenRouter, OpenCode, or other third-party promotional, trial, community, or provider-funded programs. Those providers are independent and may not have made any contractual uptime, capacity, price, or long-term availability commitment to us.
 
@@ -160,6 +172,10 @@ Your use of a third-party service is governed by its own terms and policies. You
 
 We are not liable for a third party's act, omission, content, data use, outage, price change, account restriction, model change, or termination of service, to the maximum extent permitted by law.
 
+### Your own provider accounts
+
+If you connect your own model subscription, API key, OAuth account, or other upstream entitlement to the Service, you represent and warrant that you own or are duly authorized to use it and, where applicable, to route requests from your AI agents, public-facing services, or other third parties through it. You are solely responsible for complying with the terms of service of each such provider, including any restrictions on shared, transferred, pooled, or resold access, and for any fees, suspensions, or other consequences the provider imposes. We do not review whether your use is permitted by the provider.
+
 ## 14. Plans, billing, and taxes
 
 Current features, quotas, prices, quantities, currencies, billing periods, and taxes are displayed at checkout or in your account.
@@ -247,7 +263,7 @@ To the maximum extent permitted by law, the total aggregate liability of the Ope
 - for a one-time paid plan, the amount you actually paid for the affected plan; or
 - if no fee was paid for the affected Service, CAD $50.
 
-This is a cumulative cap for all claims and claimants connected with the same account or affected plan, not a cap per event or legal theory.
+This is a cumulative cap for all claims and claimants connected with the same account or affected plan, not a cap per event or legal theory. It includes claims relating to the availability, stability, speed, quality, performance, or output of any model, including plan-included models.
 
 The exclusions and cap apply regardless of the form of action and even if a remedy fails of its essential purpose or we were advised that damage was possible. They do not apply to liability that cannot legally be excluded or limited, and they do not reduce mandatory consumer or privacy rights.
 
@@ -258,7 +274,8 @@ If you use the Service for a business, organization, or public-facing service, y
 - your User Content or public-facing service;
 - your violation of law or third-party rights;
 - your access to a website, system, data, or content;
-- an act or omission by your AI agent; or
+- an act or omission by your AI agent;
+- your breach of the terms of a provider whose subscription, key, or account you connect; or
 - your material breach of these Terms.
 
 This obligation does not apply to the extent a claim was caused by the indemnified party, and it does not apply to an individual acting solely as a consumer where prohibited by law.

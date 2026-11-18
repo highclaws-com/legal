@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Privacy Policy
 
-**Effective July 26, 2026**
+**Effective November 19, 2026**
 
 [Open Source Software Notice]({{ '/legal/open-source/' | relative_url }}) ·
 [Terms of Service]({{ '/terms/' | relative_url }})
@@ -106,6 +106,7 @@ Content may be processed by:
 
 - [OpenRouter](https://openrouter.ai/), including the underlying model provider selected or routed for a request;
 - [OpenCode](https://opencode.ai/), including models or services it makes available;
+- [InferHub](https://inferhub.dev/), a model marketplace and routing service used for plan-included models, and the upstream subscription holders and model providers through which it routes a request;
 - OpenAI or another provider that you connect, authorize, or select; and
 - a fallback provider only where you have configured or been informed of that behaviour.
 
@@ -155,6 +156,7 @@ We use the following material service providers:
 | [Resend](https://resend.com/) | Authentication, operational, and support email delivery |
 | [Google](https://policies.google.com/privacy) and [GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) | Optional OAuth authentication |
 | [OpenRouter](https://openrouter.ai/privacy/) and [OpenCode](https://opencode.ai/legal/privacy-policy) | AI routing, models, and related processing |
+| [InferHub](https://inferhub.dev/privacy) | Model marketplace and routing for plan-included models |
 
 The providers and underlying AI model operators may use subprocessors. Provider participation can change as the Service evolves. We will update this Policy when a change materially affects how personal information is handled.
 
@@ -165,7 +167,7 @@ We operate from Ontario, Canada. Service data may be processed in:
 - Canada, where the Operator is located;
 - Germany, where Hetzner infrastructure is located;
 - the United States, where several payment, identity, email, AI, and software providers operate; and
-- other countries used by Cloudflare, AI model providers, integrations, or their subprocessors.
+- other countries used by Cloudflare, AI model providers, model resellers and routing services such as InferHub, integrations, or their subprocessors.
 
 Information outside your province or country is subject to the laws and lawful-access regimes of that jurisdiction. We use reasonable contractual, organizational, and technical measures appropriate to the nature and sensitivity of the information, but we cannot guarantee that foreign authorities or providers will handle information under rules identical to those in Canada.
 
