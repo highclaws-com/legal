@@ -6,7 +6,7 @@ permalink: /legal/open-source/
 
 # Open Source Software Notice
 
-**Last updated September 20, 2026**
+**Last updated December 15, 2026**
 
 [Terms of Service]({{ '/terms/' | relative_url }}) ·
 [Privacy Policy]({{ '/privacy/' | relative_url }})
@@ -104,24 +104,12 @@ that license.
 - [Portainer Community Edition][portainer] uses the zlib License.
 - PostgreSQL and [pgvector][pgvector] use the PostgreSQL License.
 - PgBouncer uses a permissive ISC-style license.
-- Chromium includes BSD-style and other separately licensed components.
+- [Camouwolf][camouwolf] uses the BSD 3-Clause License. Its launcher and
+  [CamouCore][camoucore] use the MIT License. Chromium includes BSD-style
+  and other separately licensed components.
 
 Applicable copyright, permission, attribution, and non-misrepresentation
 notices are retained with distributed copies.
-
-## CloakBrowser Notice
-
-[CloakBrowser][cloakbrowser] includes an MIT-licensed wrapper project and a
-separately licensed compiled browser binary. The compiled CloakBrowser binary
-is proprietary software and is **not** licensed under the HighClaws AGPL or an
-open-source license. Any use of that binary is governed exclusively by the
-CloakBrowser Binary License and any separate written agreement with its
-licensor. References to CloakBrowser on this page do not grant redistribution,
-hosting, trademark, or other rights.
-
-Chromium and other upstream open-source components included in a browser
-distribution remain subject to their own notices. Their licenses do not alter
-the separate terms applicable to the CloakBrowser compiled binary.
 
 ## Containers and Transitive Dependencies
 
@@ -171,4 +159,5 @@ submitted using the Operator contact information in the
 [pgweb]: https://github.com/sosedoff/pgweb
 [portainer]: https://github.com/portainer/portainer
 [pgvector]: https://github.com/pgvector/pgvector
-[cloakbrowser]: https://github.com/CloakHQ/CloakBrowser
+[camouwolf]: https://github.com/CamouBrowser/camouwolf
+[camoucore]: https://github.com/CamouBrowser/camoucore
