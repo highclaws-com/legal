@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Open Source Software Notice
-permalink: /legal/open-source/
+permalink: /open-source/
 ---
 
 # Open Source Software Notice
