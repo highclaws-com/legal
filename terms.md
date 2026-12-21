@@ -6,7 +6,7 @@ permalink: /terms/
 
 # Terms of Service
 
-**Effective November 19, 2026**
+**Effective December 21, 2026**
 
 [Open Source Software Notice]({{ '/open-source/' | relative_url }}) ·
 [Privacy Policy]({{ '/privacy/' | relative_url }})
@@ -18,6 +18,10 @@ These Terms of Service ("Terms") govern access to and use of HighClaws, includin
 The Service is provided by the individual identified as the **Operator** at the end of these Terms. In these Terms, "we," "us," and "our" refer to the Operator.
 
 By creating an account, purchasing a plan, or using the Service, you agree to these Terms and acknowledge the [Privacy Policy]({{ '/privacy/' | relative_url }}). If you do not agree, do not use the Service.
+
+### Self-hosted copies
+
+These Terms cover only the Service that we operate. A copy of the HighClaws software run by anyone else is not part of the Service, and to the maximum extent permitted by law, we are not liable for it. See the [Self-hosted copies notice](https://github.com/highclaws-com/highclaws-core/blob/deploy/NOTICE.md#self-hosted-copies).
 
 ## 2. Eligibility and authority
 
@@ -222,7 +226,7 @@ Beta, preview, trial, promotional, and experimental features may change or stop 
 
 The Service, excluding User Content and third-party components, is owned by the Operator or applicable licensors and is protected by intellectual-property laws.
 
-Subject to these Terms, we grant you a limited, revocable, non-exclusive, non-transferable right to use the Service during the applicable account or plan term. Open-source components remain governed by their licences.
+Subject to these Terms, we grant you a limited, revocable, non-exclusive, non-transferable right to use the Service during the applicable account or plan term. Open-source components, including the HighClaws source code, remain governed by their licences, and nothing in these Terms limits the rights those licences grant.
 
 If you voluntarily provide feedback, you grant us a perpetual, worldwide, royalty-free right to use it without restriction or compensation, provided that this does not grant us a right to use your confidential User Content.
 

@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Privacy Policy
 
-**Effective November 19, 2026**
+**Effective December 21, 2026**
 
 [Open Source Software Notice]({{ '/open-source/' | relative_url }}) ·
 [Terms of Service]({{ '/terms/' | relative_url }})
@@ -18,6 +18,8 @@ This Privacy Policy explains how HighClaws collects, uses, discloses, protects, 
 HighClaws is operated by the individual identified as the **Operator and Privacy Officer** at the end of this Policy. In this Policy, "we," "us," and "our" refer to the Operator.
 
 This Policy does not govern an independent third-party service, model provider, website, or integration. Its own terms and privacy policy apply.
+
+This Policy also does not govern a copy of the HighClaws software that someone else hosts. The operator of that copy, not us, is responsible for the personal information it handles.
 
 ## 2. Key privacy information
 
