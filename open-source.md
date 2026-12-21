@@ -143,9 +143,8 @@ notices are retained with distributed copies.
 ### Software that is not open source
 
 A few components are used under their vendors' own terms and are not covered by
-an open-source license: PrimeIcons 8 (PrimeUI License), 1Password CLI, and
-Claude Code. Anyone who builds, runs, or redistributes a copy of HighClaws must
-accept and comply with those terms.
+an open-source license: 1Password CLI and Claude Code. Anyone who builds, runs,
+or redistributes a copy of HighClaws must accept and comply with those terms.
 
 ## Containers and Transitive Dependencies
 
