@@ -45,7 +45,6 @@ materials maintained for the deployed version.
 - [View corresponding source code][source]
 - [Read the complete GNU AGPL v3 license][highclaws-license]
 - [Read repository copyright and licensing notices][highclaws-notice]
-- [Read the detailed third-party notice inventory][third-party-inventory]
 
 The `deploy` branch is the authoritative public source reference for the
 currently deployed service. Historical versions remain available through the
@@ -62,7 +61,7 @@ The following list identifies the principal components directly used by the
 service. Exact releases may also contain operating-system packages, language
 libraries, fonts, icons, browser components, and other transitive dependencies.
 Their copyright and license notices are retained in the relevant source,
-package, image, or distribution and in the detailed repository inventory.
+package, image, or distribution.
 
 ### Apache License 2.0 software
 
@@ -178,7 +177,6 @@ submitted using the Operator contact information in the
 [highclaws-notice]: https://github.com/highclaws-com/highclaws-core/blob/deploy/NOTICE.md
 [self-hosted]: https://github.com/highclaws-com/highclaws-core/blob/deploy/NOTICE.md#self-hosted-copies
 [cli]: https://github.com/highclaws-com/cli
-[third-party-inventory]: https://github.com/highclaws-com/highclaws-core/blob/deploy/THIRD_PARTY_NOTICES.md
 [guacamole]: https://guacamole.apache.org/
 [neko]: https://github.com/m1k1o/neko
 [apisix]: https://github.com/apache/apisix
